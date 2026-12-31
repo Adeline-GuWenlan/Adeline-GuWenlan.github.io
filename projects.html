@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Wenlan (Adeline) Gu</title>
+<meta name="description" content="Projects of Wenlan (Adeline) Gu: an online Akakin Mahjong client and its AI, neural PDE operators, a lab knowledge base.">
+<link rel="icon" href="assets/tiles/1z.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..800&family=ZCOOL+XiaoWei&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top" aria-label="Pages">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="projects.html" aria-current="page">Projects</a></li>
+    <li><a href="failures.html">Failures</a></li>
+  </ul>
+</nav>
+<div class="site">
+<header class="side">
+  <div class="mast">
+    <img src="photo.jpg" alt="Wenlan Gu" width="600" height="600">
+    <p class="name"><a href="index.html">Wenlan (Adeline) Gu</a></p>
+    <p>Undergraduate, NYU Shanghai<br>Data Science (AI) &amp; Mathematics</p>
+    <p>Scientific Machine Learning · Optimization · Neural PDE Solvers</p>
+    <p class="mail">wg2381@nyu.edu</p>
+    <div class="icons">
+      <a href="https://github.com/Adeline-GuWenlan" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+      <a href="mailto:wg2381@nyu.edu" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 013.5 4h17A1.5 1.5 0 0122 5.5v13a1.5 1.5 0 01-1.5 1.5h-17A1.5 1.5 0 012 18.5v-13zm2.2.5L12 12l7.8-6H4.2zM20 7.8l-7.4 5.7a1 1 0 01-1.2 0L4 7.8V18h16V7.8z"/></svg></a>
+      <a class="cv" href="cv.pdf"><span>CV</span></a>
+    </div>
+  </div>
+  <div class="pine" aria-hidden="true"></div>
+</header>
+<main>
+  <div class="title"><span class="tile" aria-hidden="true"><img src="assets/tiles/3z.svg" alt="" width="300" height="400"></span><h1>Projects</h1></div>
+  <article class="entry">
+    <figure><img src="assets/art/akakin-table.png" alt="The Akakin table during a hand: tiles around a dark blue centre with the scores of the four players" width="1280" height="720"></figure>
+    <h3><a href="https://github.com/Adeline-GuWenlan/Akakin">Akakin Mahjong, an online client</a></h3>
+    <p class="org">2026 – Present, TypeScript, React, Node</p>
+    <p>A four-player client for Akakin Mahjong that plays complete matches in the browser: every call, Riichi and Open Riichi, clocks and full scoring. One player hosts, and friends anywhere join with one link, on a computer or a phone. The table is my own design, and the pine on this site grows from its centre.</p>
+  </article>
+  <article class="entry">
+    <h3>Akakin AI, training a Mahjong model</h3>
+    <p class="org">2026 – Present, PyTorch, Slurm</p>
+    <p>A model for the full Akakin deck, built on <a href="https://github.com/Equim-chan/Mortal">Mortal</a>: its network extended with new input channels and actions, connected to the client’s own rules engine, and trained by self-play on a GPU cluster.</p>
+  </article>
+  <article class="entry">
+    <h3><a href="https://github.com/Adeline-GuWenlan/FNO_Inductive_Bias">Inductive Bias of Neural PDE Operators: FNO vs. U-Net</a></h3>
+    <p class="org">Spring 2026, Python</p>
+    <p>Evaluated autoregressive rollouts on PDEBench compressible Navier–Stokes with frequency-band error decomposition: comparable low-frequency error, but up to 301× higher U-Net error in the high-frequency band.</p>
+  </article>
+  <article class="entry">
+    <h3>Lab Knowledge Base (MCP + Discord)</h3>
+    <p class="org">2026 – Present, initiator &amp; co-maintainer, Python</p>
+    <p>Python/asyncio + FastMCP service giving researchers and agents shared debugging knowledge, with SQLite FTS5/BM25 retrieval, validated writes and a serialized Git queue.</p>
+  </article>
+  <footer>© 2026 Wenlan Gu</footer>
+</main>
+</div>
+</body>
+</html>

@@ -26,7 +26,7 @@
   <div class="mast">
     <img src="photo.jpg" alt="Wenlan Gu" width="600" height="600">
     <p class="name"><a href="index.html">Wenlan (Adeline) Gu</a></p>
-    <p>Undergraduate, NYU Shanghai<br>Data Science (AI) &amp; Mathematics</p>
+    <p>Undergraduate, NYU Shanghai<br>Data Science (AI), Minor in Mathematics</p>
     <p>Scientific Machine Learning · Optimization · Neural PDE Solvers</p>
     <p class="mail">wg2381@nyu.edu</p>
     <div class="icons">
@@ -61,8 +61,9 @@
     <h3>Learned Initialization for DFT</h3>
     <p class="org"><a href="https://sheng-jie-wang.github.io/">Prof. Shengjie Wang</a> Lab, NYU Shanghai<br>Jan 2026 – May 2026</p>
     <ul>
-      <li>Contributed to a JAX model predicting constraint-valid initial electron densities for Kohn–Sham DFT, reducing SCF iterations while retaining converged accuracy.</li>
-      <li>Ran ablations across 13 molecules and built a provenance-tracked checkpoint harness (60-row benchmark table).</li>
+      <li><b>Cut solver time up to 1.96× on the same hardware:</b> Designed geometry-conditioned model for constrained optimization (Kohn–Sham DFT); gained up to <b>1.96x</b> speedup while preserving converged algorithmic accuracy.</li>
+      <li><b>Profiling GPU usage:</b> Diagnosed low GPU utilization as fragmented kernel launches rather than compute with a phase-level profiler that separated instrumentation overhead from real cost. Fused parameter updates and enabled GPU graph capture, lifting GPU usage from 19% to 52%.</li>
+      <li><b>Ablation Infrastructure:</b> Traversed five interacting tuning axes across 19 branches over 13 molecules. Built a manifest-driven checkpoint-sweep harness with clean version control and logic separation, delivering a provenance-tracked 60-row benchmark table.</li>
     </ul>
   </article>
   <section>
@@ -73,7 +74,7 @@
     <li><span class="when">Languages</span><span>Mandarin (native), English (fluent)</span></li>
     </ul>
   </section>
-  <footer>© 2026 Wenlan Gu</footer>
+  <footer>© 2027 Wenlan Gu</footer>
 </main>
 </div>
 </body>
